@@ -9,7 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.8.0",
+    "datauri": "^4.1.0",
+    "framer-motion": "^12.23.25",
+    "mongoose": "^9.0.1",
+    "multer": "^2.0.2",
     "next": "16.0.7",
+    "next-cloudinary": "^6.17.5",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
